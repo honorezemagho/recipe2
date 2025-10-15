@@ -1,0 +1,6 @@
+recipe of milk 
+take cup
+add milk 
+refer to recipe 2 to boil water 
+add boiled water
+drink
